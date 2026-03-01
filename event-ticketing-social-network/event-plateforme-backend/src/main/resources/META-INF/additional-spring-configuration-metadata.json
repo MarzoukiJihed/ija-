@@ -1,0 +1,8 @@
+{
+  "properties": [
+    {
+      "name": "application.openai.api-key",
+      "type": "java.lang.String",
+      "description": "Description for application.openai.api-key."
+  }
+] }

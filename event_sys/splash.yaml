@@ -1,0 +1,17 @@
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/splash.png
+  color_dark: "#000000"
+  image_dark: assets/Images/splash/ija_plus_logo.png
+  
+  android_12:
+    image: assets/images/splash.png
+    icon_background_color: "#FFFFFF"
+    image_dark: assets/Images/splash/ija_plus_logo.png
+    icon_background_color_dark: "#000000"
+
+  web: false
+  ios: true
+  android: true
+  fullscreen: true

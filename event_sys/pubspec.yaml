@@ -1,0 +1,106 @@
+name: event_sys
+description: "An event management system with tickets in-app purchase"
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.5 <4.0.0'
+
+#----------------------  PACKAGES  ----------------------#
+dependencies:
+  awesome_dialog: ^3.2.1
+  cached_network_image: ^3.4.1
+  clipboard: ^0.1.3
+  cupertino_icons: ^1.0.8
+  customizable_datetime_picker: ^0.0.3
+  dio: ^5.8.0+1
+  dotted_border: ^2.1.0
+  file_picker: ^8.3.1
+  flutter:
+    sdk: flutter
+  flutter_chat_ui: ^1.6.15
+  fl_chart: ^0.71.0
+  flutter_credit_card: ^4.0.1
+  flutter_native_splash: ^2.4.1
+  flutter_secure_storage: ^9.2.4
+  fluttertoast: ^8.2.4
+  geolocator: ^13.0.2
+  get: ^4.6.6
+  http: ^1.2.2
+  iconsax: ^0.0.8
+  iconsax_plus: ^1.0.0
+  image_cropper: ^9.0.0
+  image_picker: ^1.1.2
+  image_stack: ^2.1.1
+  intl: ^0.20.1
+  latlong2: ^0.9.1
+  logger: ^2.4.0
+  marquee: ^2.3.0
+  open_file: ^3.5.10
+  otp_text_field_v2: ^1.0.3
+  path_provider: ^2.1.5
+  pdf: ^3.11.2
+  pretty_qr_code: ^3.3.0
+  readmore: ^3.0.0
+  share_plus: ^7.0.2
+  shared_preferences: ^2.5.2
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.2.0+3
+  stomp_dart_client: ^2.1.3
+  url_launcher: ^6.2.5
+  vibration: ^3.1.3
+  web_socket_channel: ^3.0.3
+  otp_resend_timer: ^1.0.0
+  flutter_chat_types: ^3.6.2
+  firebase_core: ^3.14.0
+  firebase_messaging: ^15.2.7
+
+
+#------------------- ./ PACKAGES END  -------------------#
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/Images/app_icon/ija_app_icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  #----------------------  LOCAL ASSETS  ----------------------#
+  assets:
+    - assets/Fonts/
+    - assets/Images/
+    - assets/Images/onboarding/
+    - assets/Images/authentication/
+    - assets/Images/root/
+    - assets/Images/splash/
+    - assets/Images/app_icon/
+    - assets/Logos/
+    - assets/Logos/credit-card-type-icons/
+
+  #----------------------  LOCAL FONTS  ----------------------#
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/Fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/Fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/Fonts/Poppins-Italic.ttf
+          style: italic
+        - asset: assets/Fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/Fonts/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/Fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/Fonts/Poppins-Bold.ttf
+          weight: 800

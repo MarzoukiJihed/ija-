@@ -1,0 +1,18 @@
+package com.example.event_plateforme_backend.auth;
+
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.Size;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+@Builder
+public class AuthenticationRequest {
+    @Email(message = "Email is not valid")
+    private String email;
+    @Size(min = 6, message = "Password must be at least 6 characters long")
+    private String password;
+}

@@ -1,0 +1,69 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/eventsplateforme
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  mail:
+    host: localhost
+    port: 1025
+    username: ija+
+    properties:
+      mail:
+        smtp:
+          trust: "*"
+        auth: true
+        starttls:
+          enable: true
+        connectiontimeout: 5000
+        timout: 3000
+        writetimeout: 5000
+#  main:
+#    web-application-type: none
+#  shell:
+#    interactive:
+#      enabled: true
+#    script:
+#      enabled: false
+
+application:
+  security:
+    jwt:
+      expiration: 86400000
+      secret: C6E8F3A9D1B5C2E4D7F8A3B6C9D5E7F2A1B4C8D3E6F9A2B7D5C1E3F4A8B2D7C
+
+  mailing:
+    frontend:
+      activation-url:
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+  port: 8088
+  address: 0.0.0.0
+
+# == this configuration is for switching from http to https == #
+
+#  ssl:
+#    key-store: classpath:keystore.p12
+#    key-store-password: ijaplus2025
+#    key-store-type: PKCS12
+logging:
+  level:
+    org:
+      springframework:
+        web: DEBUG
+        http: DEBUG
+        security: DEBUG
